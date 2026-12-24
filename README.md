@@ -398,6 +398,7 @@ This repository is updated automatically whenever I solve a new problem on LeetC
 | ------- |
 | [0062-unique-paths](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0368-largest-divisible-subset) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -1057,6 +1058,7 @@ This repository is updated automatically whenever I solve a new problem on LeetC
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/garvit1226/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/garvit1226/LeetCode-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 ## Union-Find
 |  |
