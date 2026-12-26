@@ -320,6 +320,7 @@ This repository is updated automatically whenever I solve a new problem on LeetC
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3840-house-robber-v](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3840-house-robber-v) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3842-toggle-light-bulbs](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -769,6 +770,7 @@ This repository is updated automatically whenever I solve a new problem on LeetC
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3842-toggle-light-bulbs](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Sorting
 |  |
@@ -804,6 +806,7 @@ This repository is updated automatically whenever I solve a new problem on LeetC
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Nim Game
@@ -850,6 +853,7 @@ This repository is updated automatically whenever I solve a new problem on LeetC
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/garvit1226/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Segment Tree
 |  |
 | ------- |
