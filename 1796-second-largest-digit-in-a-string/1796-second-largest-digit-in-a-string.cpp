@@ -1,19 +1,23 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int lar = INT_MIN;
-        int ans =-1;
-        for(char c:s){
-            if(c>='0' && c<='9'){
-                if(c-'0' > lar){
-                    if(lar!=INT_MIN) ans = lar;
+        int lar = -1;
+        int ans = -1;
 
-                    lar = c-'0';
+        for (char c : s) {
+            if (c >= '0' && c <= '9') {
+                int d = c - '0';
 
+                if (d > lar) {
+                    ans = lar;
+                    lar = d;
                 }
-                else if(c-'0'>ans && c-'0'!=lar) ans = c-'0';
+                else if (d < lar && d > ans) {
+                    ans = d;
+                }
             }
         }
+
         return ans;
     }
 };
